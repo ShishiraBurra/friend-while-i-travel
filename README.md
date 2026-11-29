@@ -2,7 +2,7 @@
 
 **A conversational, regional-language voice bus companion built for everyday Indian commuters.**
 
-🌐 **Live Demo:** https://lovable.app
+🌐 **Live Demo:** https://friend-while-i-travel.lovable.app/?__lovable_receipt=mat_1d40wgsjsw8jgsz8zeqpra77r9
 
 ---
 
