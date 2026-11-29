@@ -1,4 +1,4 @@
-# Friend While I Travel (YatraSaathi) 🚌🎙️
+# Friend While I Travel 🚌🎙️
 
 **A conversational, regional-language voice bus companion built for everyday Indian commuters.**
 
