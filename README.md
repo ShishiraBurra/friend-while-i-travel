@@ -1,29 +1,23 @@
-# Welcome to your Lovable project
+# Friend While I Travel (YatraSaathi) 🚌🎙️
 
-This project was built with [Lovable](https://lovable.dev).
+**A conversational, regional-language voice bus companion built for everyday Indian commuters.**
 
-## Build with Lovable
+🌐 **Live Demo:** https://lovable.app
 
-Open your project in the [Lovable editor](https://lovable.dev) and keep building.
+---
 
-- **Ship faster**: describe what you want to build and Lovable handles the code.
-- **Stay in sync**: connect the project to GitHub and every change made in Lovable is committed straight to your repository.
-- **Full ownership**: this code is yours. Push to your repository and your changes sync back into Lovable, ready for your next prompt.
+### 💡 The Problem
+Every day, millions of travelers from rural areas and across different states commute on Indian city buses. Reading English route boards or typing into complex map apps in a crowded, moving bus is often impossible—and overworked drivers or conductors cannot always patiently explain stop details in every passenger's regional language.
 
-## Development
+### ✨ How It Works
+- **Talk Like a Friend:** Tap one button and speak naturally in Telugu, Hindi, Kannada, or English to ask where to get down for destinations like hospitals, railway stations, temples, or markets.
+- **1-Stop-Before Cautious Reminder:** Uses live GPS tracking to warn passengers one stop before their destination so they never miss their stop.
+- **Last-Mile Walking Guidance:** Tells passengers the exact distance and direction to walk after stepping off the bus.
 
-Prefer working locally? You need Node.js and npm — [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating).
+### 🚀 How to Run Locally (Starts Without Any Secret Keys)
+This prototype runs 100% client-side using browser Web Speech APIs and built-in transit route data—**no API keys or `.env` configuration required**.
 
-```sh
-git clone <this-repository-url>
-cd <repository-name>
-npm i
-npm run dev
-```
-
-## Built with
-
-- TanStack Start
-- TypeScript
-- React
-- Tailwind CSS
+1. `npm install`
+2. `npm run dev`
+3. Open in Chrome or Edge and allow microphone access.
+4.
